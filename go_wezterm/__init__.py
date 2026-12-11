@@ -192,11 +192,11 @@ def go_wezterm(pane, agent):
                                 launch_wezterm(wezterm_path, new_path, agent, logger)
                             else:
                                 # Mapping failed, fall back to the original behavior
-                                logger.log(f"Failed to create network mapping, falling back to original behavior")
+                                logger.log("Failed to create network mapping, falling back to original behavior")
                                 launch_wezterm(wezterm_path, human_readable_path, agent, logger)
                         else:
                             # No free drive letters found, fall back to the original behavior
-                            logger.log(f"No free drive letters found, falling back to original behavior")
+                            logger.log("No free drive letters found, falling back to original behavior")
                             launch_wezterm(wezterm_path, human_readable_path, agent, logger)
                 else:
                     # Couldn't parse the network path, fall back to the batch file approach
@@ -265,7 +265,7 @@ class GoWeztermDualPanes(DirectoryPaneCommand):
         processed_right = self._process_path(right_pane_path, logger)
 
         # Start WezTerm with the left pane's path
-        logger.log(f"Starting WezTerm with dual panes")
+        logger.log("Starting WezTerm with dual panes")
         logger.log(f"Left pane: {processed_left}")
         logger.log(f"Right pane: {processed_right}")
 
@@ -420,11 +420,11 @@ class MapNetworkDrive(DirectoryPaneCommand):
                                 
                             else:
                                 # Mapping failed
-                                logger.log(f"Failed to create network mapping")
+                                logger.log("Failed to create network mapping")
                                 show_alert(f"Failed to create network mapping for {server_share}")
                         else:
                             # No free drive letters found
-                            logger.log(f"No free drive letters found")
+                            logger.log("No free drive letters found")
                             show_alert("No free drive letters available for mapping")
                 else:
                     # Couldn't parse the network path
