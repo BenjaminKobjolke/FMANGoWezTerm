@@ -206,3 +206,11 @@ marimo/_static/
 marimo/_lsp/
 __marimo__/
 claude-plans
+tickets/
+HANDOFF.md
+PLAN.md
+PLAN_*.md
+graphify-out/
+tmp/commit_msg.tmp
+code_analysis_results/
+.reasonix/
