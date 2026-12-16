@@ -6,7 +6,7 @@ _This is a Windows plugin for [fman](https://fman.io/), a dual pane file manager
 
 ### GoWezterm
 
-Opens the current directory in a new WezTerm window. On start, WezTerm prompts `[C]laude or [P]i:` (using the included `scripts/pdir.bat` and `scripts/pick_agent.bat`).
+Opens the current directory in a new WezTerm window. The shell and any startup prompt depend on your WezTerm `default_prog` configuration. The sample configuration below uses the included `scripts/pdir.bat` and `scripts/pick_agent.bat` to show a `[C]laude or [P]i:` prompt.
 
 ### GoWeztermClaude
 
@@ -31,6 +31,12 @@ Use the Command Palette to run the "map_network_drive" command. This command:
 
 1. Maps the current network path to a drive letter (using an existing mapping or creating a new one)
 2. Navigates to the mapped path in fman
+
+## Select terminal and F9
+
+GoWezterm includes a WezTerm entry for fman's **Select terminal** command. This requires an fman++ version with plugin terminal preset support (#20449) and `wezterm-gui.exe` available on `PATH`; fman uses `PATH` to decide whether to show the entry. After updating the plugin, reload it or restart fman, open the Command Palette, run **Select terminal**, and choose **WezTerm**. Press **F9** in a pane to open WezTerm in that pane's folder.
+
+With **Auto** selected, fman keeps Core's built-in terminal preference order. Choosing **WezTerm** explicitly makes it the terminal launched by F9. This preset launches through fman's Core terminal support and uses the startup behavior from your WezTerm configuration. It does not use GoWezterm's fixed executable path, agent overrides, or network path mapping; the existing GoWezterm commands keep those features.
 
 ### Network Path Handling
 
