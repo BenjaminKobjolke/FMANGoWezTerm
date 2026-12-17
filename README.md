@@ -34,7 +34,7 @@ Use the Command Palette to run the "map_network_drive" command. This command:
 
 ## Select terminal and F9
 
-GoWezterm includes a WezTerm entry for fman's **Select terminal** command. This requires an fman++ version with plugin terminal preset support (#20449) and `wezterm-gui.exe` available on `PATH`; fman uses `PATH` to decide whether to show the entry. After updating the plugin, reload it or restart fman, open the Command Palette, run **Select terminal**, and choose **WezTerm**. Press **F9** in a pane to open WezTerm in that pane's folder.
+GoWezterm includes a WezTerm entry for fman's **Select terminal** command. This requires an fman++ version with plugin terminal preset support (#20449) and WezTerm installed in `C:\Program Files\WezTerm` (the same path GoWezterm's own commands use); fman shows the entry only when `C:\Program Files\WezTerm\wezterm-gui.exe` exists. After updating the plugin, reload it or restart fman, open the Command Palette, run **Select terminal**, and choose **WezTerm**. Press **F9** in a pane to open WezTerm in that pane's folder.
 
 With **Auto** selected, fman keeps Core's built-in terminal preference order. Choosing **WezTerm** explicitly makes it the terminal launched by F9. This preset launches through fman's Core terminal support and uses the startup behavior from your WezTerm configuration. It does not use GoWezterm's fixed executable path, agent overrides, or network path mapping; the existing GoWezterm commands keep those features.
 
