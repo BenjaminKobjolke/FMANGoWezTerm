@@ -4,9 +4,17 @@
     "TICKETS_WATCHER_COMMANDS.md": 3
   },
   "command_check_scripts": [
+    "analyze_changed_and_new_files.bat",
+    "analyze_code.bat",
+    "analyze_code_config.bat",
     "graphify_update.bat"
   ],
-  "analysis_commands": [],
+  "analysis_commands": [
+    {
+      "command": "analyze_changed_and_new_files.bat",
+      "kind": "code_quality"
+    }
+  ],
   "analysis_commands_seen": {
     "scripts": [
       "graphify_update.bat"

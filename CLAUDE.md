@@ -35,3 +35,19 @@ they are intentionally referenced, not imported.
 
 fman owns plugin discovery, commands, dialogs, and the runtime; developer-tool Python requirements do not upgrade the host interpreter. Graphify scans `go_wezterm/`; the nested `scripts/` folder contains batch helpers whose shell behavior is inspected separately.
 
+## Code Analysis
+
+Run the changed-files analyzer after implementing a feature, completing a plan, or fixing a bug:
+
+```powershell
+cmd /c '.\tools\analyze_changed_and_new_files.bat'
+```
+
+It checks changed and untracked files and fails on warnings or errors. For a whole-project audit, run:
+
+```powershell
+cmd /c '.\tools\analyze_code.bat'
+```
+
+Reports are written to `code_analysis_results/`. Ruff ignores `W191` because this fman plugin follows its existing tab-indentation convention, and `E501` because it has no configured line-length limit.
+
