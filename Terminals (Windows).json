@@ -1,9 +1,9 @@
 [
   {
     "name": "WezTerm",
-    "exe": "wezterm-gui.exe",
+    "exe": "C:\\Program Files\\WezTerm\\wezterm-gui.exe",
     "terminal": {
-      "args": ["wezterm-gui.exe", "start", "--cwd", "{curr_dir}"]
+      "args": ["C:\\Program Files\\WezTerm\\wezterm-gui.exe", "start", "--cwd", "{curr_dir}"]
     }
   }
 ]
